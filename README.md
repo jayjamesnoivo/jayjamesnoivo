@@ -16,7 +16,7 @@ I enjoy learning new tools, collaborating with teams, and improving my developme
 
 # 🏅 Sports passions
 
-Outside of tech, I’m a huge **sports enthusiast** — especially **football, hockey, basketball, and american football**. Every day, I follow every sports news & games. I follow alot of sports pages, insiders, sports rumors, etc. 
+Outside of tech, I’m a huge **sports enthusiast** — especially **football, hockey, basketball, and american football**. Every day, I follow every sports news & games. I follow alot of sports pages, insiders, sports rumors, etc. I'm also a Football & Hockey player since more than 20 years.
 
 My favorite teams are :
 
