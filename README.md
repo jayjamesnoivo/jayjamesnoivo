@@ -5,7 +5,7 @@
 
 # 🚀 About Me
 
-I am a software development student at the College de Maisonneuve & currently working for the **city of Montreal** as a **col bleu**. I'm also **captain & owner** of a football club for **Montrealista FC** in the **LSAQ (Ligue de Soccer Amateur du Québec)**.
+I am a software development student at the College de Maisonneuve & currently working for the **city of Montreal** as a **col bleu**. I'm also **captain & owner** of a football club **Montrealista FC** in the **LSAQ (Ligue de Soccer Amateur du Québec)**.
 
 Before transitioning into software development, I worked for 7 years (2017–2024) at **Intact Insurance** as an **automobile damage estimator** for 2 years, **customer service agent** for 1 year, **subscription** for more than a year for Covid-19 urgency & **vehicule attendant** for 4 years.  
 This experience strengthened my analytical skills, attention to detail, customer communication, and ability to work under pressure.
